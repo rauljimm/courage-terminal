@@ -1,6 +1,6 @@
 # courage-terminal
 
-Courage the Cowardly Dog, nervously typing in pixel art behind your terminal, with a colour palette to match.
+Courage the Cowardly Dog, nervously typing behind your terminal, with a colour palette to match.
 
 - **Animated background:** kitty only. The frames play behind your text.
 - **Colours:** kitty, plus any terminal running fish (foot, alacritty...).
@@ -17,14 +17,14 @@ cd courage-terminal
 
 Then close every kitty window and open a new one.
 
-The installer downloads the GIF, pixelates it into `~/.config/kitty/courage/`, and adds one `include` line to `kitty.conf` (a backup is saved as `kitty.conf.before-courage`). If you use fish, it also adds `conf.d/courage.fish`.
+The installer downloads the GIF, cleans up and enlarges its frames into `~/.config/kitty/courage/`, and adds one `include` line to `kitty.conf` (a backup is saved as `kitty.conf.before-courage`). If you use fish, it also adds `conf.d/courage.fish`.
 
 ## Tweak
 
 Edit `courage.conf` and run `./install.sh` again.
 
 - Picture too bright or too dark: `background_tint` (higher is darker).
-- Chunkier or finer pixels: change both `250`s in `install.sh`.
+- Pixel-art look: in `install.sh`, replace the `-statistic ... -unsharp 0x3+1+0` options with `-filter box -resize 250x`, and set `background_image_linear no` in `courage.conf`.
 
 ## Uninstall
 
