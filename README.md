@@ -5,6 +5,9 @@ Courage the Cowardly Dog, nervously typing behind your terminal, with a colour p
 - **Animated background:** kitty only. The frames play behind your text.
 - **Colours:** kitty, plus any terminal running fish (foot, alacritty...).
 
+<img width="938" height="491" alt="image" src="https://github.com/user-attachments/assets/6ac029aa-fa20-449b-8d3e-aa480b11d3c2" />
+
+
 ## Install
 
 Needs kitty 0.51 or newer (older versions are untested), `curl` and ImageMagick 7.
