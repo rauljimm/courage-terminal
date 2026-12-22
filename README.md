@@ -24,7 +24,7 @@ The installer downloads the GIF, pixelates it into `~/.config/kitty/courage/`, a
 Edit `courage.conf` and run `./install.sh` again.
 
 - Picture too bright or too dark: `background_tint` (higher is darker).
-- Chunkier or finer pixels: change both `125`s in `install.sh`.
+- Chunkier or finer pixels: change both `250`s in `install.sh`.
 
 ## Uninstall
 

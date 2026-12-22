@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-# To change the pixel size, edit both 125s below.
+# To change the pixel size, edit both 250s below.
 url='https://i.pinimg.com/originals/e1/d4/c7/e1d4c7ddfa20bbfdd77b564e548a4c3c.gif'
 config="${XDG_CONFIG_HOME:-$HOME/.config}"
 dest="$config/kitty/courage"
@@ -19,9 +19,9 @@ curl -fsSL "$url" -o "$gif"
 
 mkdir -p "$dest"
 # Stack the frames while reducing colours so they all share one palette (no flicker).
-height="$(magick "$gif[0]" -filter box -resize 125x -format %h info:)"
-magick "$gif" -coalesce -filter box -resize 125x -append +repage +dither -colors 32 \
-    -crop "125x$height" +repage "$dest/frame-%02d.png"
+height="$(magick "$gif[0]" -filter box -resize 250x -format %h info:)"
+magick "$gif" -coalesce -filter box -resize 250x -append +repage +dither -colors 64 \
+    -crop "250x$height" +repage "$dest/frame-%02d.png"
 [ -f "$dest/frame-01.png" ] || { echo "Frame extraction failed" >&2; exit 1; }
 cp courage.conf animate.py "$dest/"
 
